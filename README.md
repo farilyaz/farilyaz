@@ -4,12 +4,12 @@
 21 Year Old Undergrad Exploring The Machinations Of Reality
 
 ## Things I have built
-- 🥱 [Nap](https://nap-code.com/) - agent that builds anything you want
-- ✈️ [SuperFlights](https://www.superflights.co.in/) - flight booking engine
-- 🗣️ [Oddmouth](https://github.com/farilyaz/Oddmouth) - free voice model you can use online
-- 🧭 [Battuta](https://github.com/farilyaz/Battuta) - scraping agent that finds and researches leads
-- ♟️ [Stardust](https://github.com/farilyaz/Stardust) - chess engine aiming for the stars
-- 💤 [Napster](https://github.com/farilyaz/Napster) - where Nap started
+- [Nap](https://nap-code.com/) - agent that builds anything you want
+- [SuperFlights](https://www.superflights.co.in/) - flight booking engine
+- [Oddmouth](https://github.com/farilyaz/Oddmouth) - free voice model you can use online
+- [Battuta](https://github.com/farilyaz/Battuta) - scraping agent that finds and researches leads
+- [Stardust](https://github.com/farilyaz/Stardust) - chess engine aiming for the stars
+- [Napster](https://github.com/farilyaz/Napster) - where Nap started
 
 
 ## Connect With Me
