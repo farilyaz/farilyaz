@@ -1,5 +1,5 @@
 
-# 👋 Hi, I'm Farzeen
+# 👋 Hi, I'm Ilyas
 
 21, undergrad in Delhi. I build agents, voice models and chess engines.
 
