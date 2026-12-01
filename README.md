@@ -1,7 +1,7 @@
 
 # 👋 Hi, I'm Farzeen
 
-21 Year Old Undergrad Exploring The Machinations Of Reality
+21, undergrad in Delhi. I build agents, voice models and chess engines.
 
 ## Things I have built
 - [Nap](https://nap-code.com/) - agent that builds anything you want
