@@ -1,14 +1,15 @@
 
-# 👋 Hi, I'm Ilyas
+#👋 Hi, I'm Ilyas
 
-21, undergrad in Delhi. I build agents, voice models and chess engines.
+21, living in Delhi. Building agents, apps, game devving, voice models and chess engines, researching math problems and other obscure shit 
 
-## Things I have built
-- [Nap](https://nap-code.com/) - agent that builds anything you want
-- [SuperFlights](https://www.superflights.co.in/) - flight booking engine
-- [Oddmouth](https://github.com/farilyaz/Oddmouth) - free voice model you can use online
-- [Battuta](https://github.com/farilyaz/Battuta) - scraping agent that finds and researches leads
-- [Stardust](https://github.com/farilyaz/Stardust) - chess engine aiming for the stars
+## Things I have Made Over the Time
+- [Nap](https://nap.cx/) - Use Parallel Agents With Ease On MacOS
+- [SuperFlights](https://www.superflights.co.in/) - Flight Booking Engine, Did ₹15,00,000 of GBR
+- [Oddmouth](https://github.com/farilyaz/Oddmouth) - OpenSourced Free TTS Voice Model & Generation on Website itself (no server no data leaving your computer)
+- [Battuta](https://github.com/farilyaz/Battuta) - Free Scraping Agent Finding For Obscure Datasets and Building Datasets More Easily
+- [Stardust](https://github.com/farilyaz/Stardust) - Chess Engine Eating Stockfish For Lunch and Reckless For Dinner
+- [Unleaf](https://unleaf.lol) - Easier and More Accessible Overleaf For Writing Research Papers 
 
 
 ## Connect With Me
