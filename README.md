@@ -6,7 +6,7 @@
 ## Things I have Made Over the Time
 - 👻 [Nap](https://nap.cx/) - Use Parallel Agents With Ease On MacOS
 - 🛩️ [SuperFlights](https://www.superflights.co.in/) - Flight Booking Engine, Did ₹15,00,000 of GBR (closed now)
-- 📣 [Oddmouth](https://github.com/farilyaz/Oddmouth) - OpenSourced Free TTS Voice Model & Generation on Website itself (no server no data leaving your computer)
+- 📣 [Oddmouth](https://github.com/farilyaz/Oddmouth) - OpenSourced Free TTS Voice Model & Generation and Model Embedded on Website
 - 🤔 [Battuta](https://github.com/farilyaz/Battuta) - Free Scraping Agent Finding For Obscure Datasets and Building Datasets More Easily
 - ✨ [Stardust](https://github.com/farilyaz/Stardust) - Chess Engine Eating Stockfish For Lunch and Reckless For Dinner
 - 🍀 [Unleaf](https://unleaf.lol) - Easier and More Accessible Overleaf For Writing Research Papers 
