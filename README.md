@@ -1,7 +1,7 @@
 
-#👋 Hi, I'm Ilyas
+# 👋 Hi, I'm Ilyas
 
-21, living in Delhi. Building agents, apps, game devving, voice models and chess engines, researching math problems and other obscure shit 
+21, living in Delhi. Building agents, apps, game devving, voice models and chess engines, researching math problems and other obscure shit, working on designs, sounds and music as well
 
 ## Things I have Made Over the Time
 - 👻 [Nap](https://nap.cx/) - Use Parallel Agents With Ease On MacOS
